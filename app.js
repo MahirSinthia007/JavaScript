@@ -40,7 +40,7 @@ function rock_paper_scissor(p1,p2){
     if (!["rock","paper","scissor"].includes(p2)){
         console.log("Invalid choice")
     }
-    
+
     if ((p1==="rock" && p2==="scissor") || (p1==="paper" && p2==="rock") || (p1==="scissor" && p2==="paper")){
         console.log("Player 1 win");
 
@@ -53,3 +53,8 @@ function rock_paper_scissor(p1,p2){
 
     }
 }
+
+let nums= [1,2,3,4,5];
+x= nums.includes(4);
+console.log(x);
+
